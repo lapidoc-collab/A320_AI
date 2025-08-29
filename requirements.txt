@@ -1,0 +1,7 @@
+flask
+gradio
+llama-index
+langchain
+sentence-transformers
+PyPDF2
+
